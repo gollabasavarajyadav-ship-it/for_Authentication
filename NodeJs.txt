@@ -1,0 +1,43 @@
+						Node.Js
+
+Node.js is an open-source, cross-platform runtime environment that runs JavaScript outside the browser.
+--Normally, JavaScript runs inside browsers such as Chrome. With Node.js, we can execute JavaScript on a computer or server.
+---For Project create : mkdir Project Name
+		   cd Project Name
+		   npm init -y
+		   code .
+
+for import modules we use require key word and we need to assign one variable also.
+Example:const fs = require("fs");
+
+for exports we use module.exports module name
+note: in Javascript and react for importing modules or packeges we use import key-word.
+           we are using default key-word
+
+Why do we use Node.js?
+1. Develop backend applications.
+2. Create REST APIs.
+3. Connect frontend applications with databases.
+4. Handle login and registration.
+5. Process user requests.
+
+
+Node.js uses the following important components:
+Component		Purpose
+V8 Engine			Executes JavaScript
+Event Loop		Manages asynchronous operations
+Libuv			Handles asynchronous I/O and thread pool
+Call Stack			Executes JavaScript functions
+Callback Queue		Holds callbacks waiting for execution
+Thread Pool		Handles certain time-consuming operations
+
+Some Node.js modules
+Module		    Purpose		Real-time usage
+fs		File system		Used to create, read, update and delete files.
+path		File paths			Manage file locations
+os		Operating system		Get system information
+crypto		Cryptographic operations	Hashing and security
+
+
+
+
